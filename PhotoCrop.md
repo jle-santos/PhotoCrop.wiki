@@ -1,0 +1,1 @@
+PhotoCrop tool for cropping scanned images.
